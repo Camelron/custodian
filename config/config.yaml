@@ -1,0 +1,40 @@
+agent:
+  name: "Custodian"
+  version: "0.1.0"
+  
+  # Model configuration
+  model:
+    provider: "gemini"  # openai, anthropic, or gemini
+    name: "gemini-2.0-flash-exp"
+    temperature: 0.7
+  
+  # Lifecycle settings
+  lifecycle:
+    # Check-in intervals (in seconds)
+    proactive_check_interval: 3600  # 1 hour
+    reminder_check_interval: 60     # 1 minute
+    
+    # Enable/disable features
+    proactive_mode: true
+    human_in_loop_required: false
+
+# Storage configuration
+storage:
+  type: "json"  # json, sqlite, or postgres
+  path: "./data"
+  
+# Tools configuration
+tools:
+  enabled:
+    - store_life_data
+    - retrieve_life_data
+    - add_task
+    - list_tasks
+    - set_reminder
+
+# User preferences (examples)
+user:
+  timezone: "America/New_York"
+  notification_preferences:
+    email: false
+    console: true
