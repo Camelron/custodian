@@ -20,17 +20,22 @@ agent:
 
 # Storage configuration
 storage:
-  type: "json"  # json, sqlite, or postgres
-  path: "./data"
+  type: "obsidian"  # obsidian vault
+  path: "C:\\Users\\camth\\ws\\custodian-vault"
   
 # Tools configuration
 tools:
   enabled:
-    - store_life_data
-    - retrieve_life_data
+    - store_note
+    - retrieve_note
+    - append_to_note
+    - list_notes
+    - store_goal
+    - retrieve_goals
     - add_task
     - list_tasks
-    - set_reminder
+    - add_to_daily_note
+    - store_preference
 
 # User preferences (examples)
 user:
